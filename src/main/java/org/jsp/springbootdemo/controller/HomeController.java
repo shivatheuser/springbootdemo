@@ -18,7 +18,7 @@ public class HomeController {
 
 	@RequestMapping(value = "/home")
 	public String home() {
-		return "Welcome To Spring Boot Class";
+		return "Welcome To Spring Boot Class, HI";
 	}
 
 	@RequestMapping(value = "/hello")
