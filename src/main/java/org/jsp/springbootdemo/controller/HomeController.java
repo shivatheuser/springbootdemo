@@ -15,6 +15,11 @@ import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class HomeController {
+	@RequestMapping(value="/sign in")
+	public String signin() {
+		System.out.println("please fill your details");
+		return "you have successfully signed in";
+	}
 
 	@RequestMapping(value = "/home")
 	public String home() {
